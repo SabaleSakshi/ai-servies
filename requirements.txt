@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+torch
+transformers
+captum
+numpy
+pandas
+scikit-learn
+pydantic
+python-dotenv
+pytorch-lightning
+sentencepiece
+accelerate
+pydantic-settings
+huggingface_hub
